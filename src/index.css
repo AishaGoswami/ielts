@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Fonts: use system stack for performance; can swap to Inter later */
+:root {
+  --radius: 12px;
+}
+
+/* Reusable card */
+.card {
+  @apply rounded-2xl bg-white shadow-[0_6px_40px_-12px_rgba(16,24,40,0.12)] border border-slate-100;
+}
+
+.btn-primary {
+  @apply inline-flex items-center justify-center gap-2 rounded-xl bg-brand-600 text-white font-semibold px-5 py-3 shadow-sm hover:bg-brand-700 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-400 transition-colors;
+}
+
+.container-px {
+  @apply px-4 sm:px-6 lg:px-8;
+}
